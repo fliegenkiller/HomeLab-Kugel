@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "homelab-kugel",
+  "name": "HomeLab Kugel",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "minAndroidSdk": 24,
+  "minAppVersion": "2026.12.27",
+  "entryClass": "homelab.kugel.KugelPlugin",
+  "description": "Eine Techno-Kugel als Design für Voice Satellite. Zeigt Zuhören, Nachdenken und die Antwort im Vollbild.",
+  "author": "fliegenkiller",
+  "license": "Apache-2.0",
+  "capabilities": ["overlay", "host.read", "voice.skin", "voice.text"],
+  "voiceSkinThumbnail": "kugel.webp"
+}

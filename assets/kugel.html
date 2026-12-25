@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>html,body{margin:0;height:100%;background:#020604;overflow:hidden}voice-matrix-card{position:fixed;inset:0;display:block}</style></head><body>
+<script>/*KARTE*/</script>
+<script>
+const karte=document.createElement('voice-matrix-card');
+karte.setConfig({entity:'s.a',transcript_entity:'s.f',response_entity:'s.t',style:'tech',fullscreen:true,show_clock:true,show_transcript:true,tap_action:'none',node_label:'Local node · Spark',render_scale:0.67,motion:'ruhig',max_fps:30});
+document.body.appendChild(karte);
+// Wird vom Plugin gerufen. Nach dem Vorlesen meldet die App "idle", zeigt die Antwort aber noch.
+window.kugel=(zustand,frage,antwort)=>{
+  const s=zustand&&zustand!=='idle'?zustand:antwort?'responding':frage?'processing':'listening';
+  karte.hass={states:{'s.a':{state:s,attributes:{}},'s.f':{state:frage||'',attributes:{}},'s.t':{state:antwort||'',attributes:{}}}};
+};
+window.kugel('listening','','');
+</script></body></html>
